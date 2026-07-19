@@ -222,9 +222,9 @@ echo "# Computer-Science" >> README.md
 ```
 
 | Operator | Action | If the file already exists |
-| --- | --- |
+| --- | --- | --- |
 | `>`| Redirect & Overwrite | Wipes it clean and writes the new data. |
-| `>>`| Redirect & Append | Preserves it and adds the new data to the bottom. |
+| `>>` | Redirect & Append | Preserves it and adds the new data to the bottom. |
 
 
 ### **cat**
